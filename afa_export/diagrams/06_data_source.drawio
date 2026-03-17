@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="資料來源與架構流向" id="d">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;b&gt;資料來源與架構流向&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#2F5233;fontSize=28;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="510" y="15" width="900" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;b style=&quot;font-size:16px;&quot;&gt;FarmTransData&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;交易行情&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;&lt;font color=&quot;#E8752A&quot;&gt;52,867 筆&lt;/font&gt; | 每日&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="100" width="300" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b style=&quot;font-size:16px;&quot;&gt;TAPData&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;產銷履歷&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;&lt;font color=&quot;#E8752A&quot;&gt;21,236 筆&lt;/font&gt; | 每日&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="295" width="300" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;b style=&quot;font-size:16px;&quot;&gt;TownCropData&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;農情調查&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;&lt;font color=&quot;#E8752A&quot;&gt;9,627 筆&lt;/font&gt; | 年度&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="490" width="300" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b style=&quot;font-size:16px;&quot;&gt;CostData&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;生產成本&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;&lt;font color=&quot;#E8752A&quot;&gt;1,450 筆&lt;/font&gt; | 年度&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="685" width="300" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;b style=&quot;font-size:16px;&quot;&gt;data/raw/&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;CSV 存檔&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="460" y="360" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&lt;b style=&quot;font-size:16px;&quot;&gt;data/processed/&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;69 維特徵&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8752A;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="790" y="360" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="&lt;b style=&quot;font-size:16px;&quot;&gt;model/&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;AI 預測&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="360" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="&lt;b style=&quot;font-size:16px;&quot;&gt;dashboard&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;決策展示&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="1450" y="360" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#888888;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="3" target="7" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#888888;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="4" target="7" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#888888;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="5" target="7" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#888888;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="6" target="7" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=3;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="7" target="8" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=3;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="8" target="9" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=3;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="9" target="10" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="&lt;b&gt;4 支 API&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#888888;fontSize=13;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="100" y="510" width="260" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="&lt;b&gt;原始資料&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#888888;fontSize=13;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="460" y="510" width="260" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="&lt;b&gt;69 維特徵&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#888888;fontSize=13;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="790" y="510" width="260" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="&lt;b&gt;MAPE &lt; 15%&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#888888;fontSize=13;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="510" width="260" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="&lt;b&gt;儀表板&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#888888;fontSize=13;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1450" y="510" width="260" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,16 @@
+requests
+pandas
+numpy
+prophet
+xgboost
+lightgbm
+scipy
+shap
+scikit-learn
+streamlit
+plotly
+matplotlib
+fpdf2
+python-docx
+schedule
+pytest

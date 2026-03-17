@@ -1,0 +1,6 @@
+﻿component,label,first_year,last_year,first_value,last_value,cagr_pct,avg_share_pct,is_fastest
+cost_seed,種苗費,2015,2024,22147.0,31172.0,3.87,10.5,False
+cost_fertilizer,肥料費,2015,2024,28634.0,34321.0,2.03,12.9,False
+cost_pesticide,農藥費,2015,2024,31579.0,82478.0,11.26,21.6,True
+cost_labor,人工費,2015,2024,89216.0,120043.0,3.35,41.4,False
+cost_machine,機械/包工費,2015,2024,14078.0,18883.0,3.32,6.8,False

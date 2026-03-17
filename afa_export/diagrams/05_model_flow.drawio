@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="模型訓練與預測流程" id="d">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;b&gt;模型訓練與預測流程&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#2F5233;fontSize=28;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="510" y="15" width="900" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;b style=&quot;font-size:18px;&quot;&gt;統一每日時間序列 (69 欄)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=16;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="560" y="85" width="800" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b style=&quot;font-size:15px;&quot;&gt;時序 70/30 切割 — 訓練 2015~2022 / 測試 2023~2026&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8752A;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="360" y="210" width="1200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=3;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="3" target="4" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b style=&quot;font-size:20px;&quot;&gt;Prophet&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:13px;&quot;&gt;趨勢 + 季節性 + 7 個回歸變數&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="120" y="340" width="580" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=3;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="4" target="6" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&lt;b style=&quot;font-size:20px;&quot;&gt;XGBoost&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:13px;&quot;&gt;66 個特徵 + 非線性交互&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="340" width="580" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=3;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="4" target="8" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="&lt;b&gt;Prophet 預測值&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=15;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="180" y="530" width="460" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7BAD6D;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="6" target="10" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="&lt;b&gt;XGBoost 預測值&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=15;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="1280" y="530" width="460" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7BAD6D;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="8" target="12" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="&lt;b style=&quot;font-size:18px;&quot;&gt;Ensemble 集成&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:13px;&quot;&gt;w × Prophet + (1-w) × XGBoost&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8752A;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="580" y="660" width="760" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=3;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="10" target="14" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=3;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="12" target="14" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="&lt;b&gt;SHAP 特徵解釋&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="1440" y="660" width="360" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#888888;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="12" target="17" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="&lt;font color=&quot;#E8752A&quot;&gt;&lt;b style=&quot;font-size:20px;&quot;&gt;甘藍 XGBoost MAPE: 4.75%&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#E8752A;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="120" y="810" width="500" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="&lt;font color=&quot;#7BAD6D&quot;&gt;&lt;b style=&quot;font-size:18px;&quot;&gt;目標 &amp;lt; 15%  PASS&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#7BAD6D;fontSize=18;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="710" y="810" width="500" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="&lt;font color=&quot;#E8752A&quot;&gt;&lt;b style=&quot;font-size:20px;&quot;&gt;文心蘭 XGBoost MAPE: 2.36%&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#E8752A;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="810" width="540" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

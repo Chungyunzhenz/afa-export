@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="三色燈號預警觸發流程" id="d">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;b&gt;三色燈號預警觸發流程&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#2F5233;fontSize=28;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="410" y="15" width="1100" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="TownCropData&lt;br&gt;&lt;i&gt;年度產量&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="130" width="210" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b style=&quot;font-size:16px;&quot;&gt;供給指數&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;當期產量 / 5年均量&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="310" y="120" width="280" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#888888;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="3" target="4" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&amp;lt;1.1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="145" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="1.1~1.2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F5A623;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="730" y="145" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&amp;gt;1.2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D94040;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="810" y="145" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#888888;strokeWidth=1;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="4" target="6" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="FarmTransData&lt;br&gt;&lt;i&gt;每日均價&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="370" width="210" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="&lt;b style=&quot;font-size:16px;&quot;&gt;價格跌幅&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;(30天前 - 當前) / 30天前&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="310" y="360" width="280" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#888888;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="10" target="11" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="&amp;lt;10%" style="ellipse;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="385" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="10~20%" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F5A623;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="730" y="385" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="&amp;gt;20%" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D94040;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="810" y="385" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#888888;strokeWidth=1;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="11" target="13" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="TownCropData&lt;br&gt;&lt;i&gt;種植面積&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="610" width="210" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="&lt;b style=&quot;font-size:16px;&quot;&gt;面積成長&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;(本年 - 去年) / 去年&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="310" y="600" width="280" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#888888;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="17" target="18" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="&amp;lt;10%" style="ellipse;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="625" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="10~20%" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F5A623;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="730" y="625" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="&amp;gt;20%" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D94040;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="810" y="625" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#888888;strokeWidth=1;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="18" target="20" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="24" value="&lt;b style=&quot;font-size:18px;&quot;&gt;整體燈號判斷&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:13px;&quot;&gt;任一指標達紅燈&lt;br&gt;→ &lt;font color=&quot;#D94040&quot;&gt;&lt;b&gt;整體紅燈&lt;/b&gt;&lt;/font&gt;&lt;br&gt;否則取最高嚴重度&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="940" y="250" width="320" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="25" value="&lt;font color=&quot;#7BAD6D&quot;&gt;&lt;b&gt;綠燈：正常監控&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#7BAD6D;fontSize=14;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="830" width="300" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="26" value="&lt;font color=&quot;#F5A623&quot;&gt;&lt;b&gt;黃燈：提前調配庫存&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#F5A623;fontSize=14;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="440" y="830" width="350" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="27" value="&lt;font color=&quot;#D94040&quot;&gt;&lt;b&gt;紅燈：啟動耕鋤 / 外銷 / 加工&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#D94040;fontSize=14;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="880" y="830" width="400" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

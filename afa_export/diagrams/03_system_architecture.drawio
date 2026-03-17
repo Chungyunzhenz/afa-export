@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="系統架構" id="d">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;b&gt;系統架構 — 四層自動化流水線&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#2F5233;fontSize=28;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="460" y="15" width="1000" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;b style=&quot;font-size:22px;&quot;&gt;Layer 1: 資料擷取&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:14px; opacity:0.7;&quot;&gt;data_fetcher.py&lt;/i&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;&quot;&gt;FarmTransData | TAPData | TownCropData | CostData&lt;/span&gt;&lt;br&gt;&lt;font color=&quot;#E8752A&quot;&gt;&lt;b&gt;52,867 + 21,236 + 9,627 + 1,450 筆&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="100" y="85" width="1720" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b style=&quot;font-size:22px;&quot;&gt;Layer 2: 資料處理&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:14px; opacity:0.7;&quot;&gt;data_processor.py&lt;/i&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;&quot;&gt;日期標準化 → 欄位統一 → 每日聚合 → 多源合併 → 特徵工程&lt;/span&gt;&lt;br&gt;&lt;font color=&quot;#E8752A&quot;&gt;&lt;b&gt;甘藍 69 欄 / 文心蘭 65 欄&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="100" y="325" width="1720" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=3;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="3" target="4" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b style=&quot;font-size:22px;&quot;&gt;Layer 3: 模型預測&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:14px; opacity:0.7;&quot;&gt;model/&lt;/i&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;&quot;&gt;Prophet + XGBoost + Ensemble + SHAP 解釋 + 回測&lt;/span&gt;&lt;br&gt;&lt;font color=&quot;#E8752A&quot;&gt;&lt;b&gt;XGBoost MAPE: 4.75% / 2.36%&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="100" y="565" width="1720" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=3;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="4" target="6" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&lt;b style=&quot;font-size:22px;&quot;&gt;Layer 4: 應用展示&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:14px; opacity:0.7;&quot;&gt;scripts/ + alerts.py&lt;/i&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;&quot;&gt;靜態 HTML 儀表板 (Plotly.js) + 三色燈號預警&lt;/span&gt;&lt;br&gt;&lt;font color=&quot;#E8752A&quot;&gt;&lt;b&gt;6 張卡片 x 2 作物 Tab&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="100" y="805" width="1720" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=3;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="6" target="8" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

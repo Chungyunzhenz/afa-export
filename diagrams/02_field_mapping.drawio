@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="四支 API 欄位統一對照" id="d">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;b&gt;四支 API 欄位統一對照&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;fontColor=#2F5233;fontSize=28;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="510" y="15" width="900" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;b style=&quot;font-size:16px;&quot;&gt;FarmTransData&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:12px;&quot;&gt;交易行情&lt;/i&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;交易日期 (民國年)&lt;br&gt;平均價 / 上價 / 中價 / 下價&lt;br&gt;交易量 / 市場名稱 / 作物名稱&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="420" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b style=&quot;font-size:16px;&quot;&gt;TAPData&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:12px;&quot;&gt;產銷履歷&lt;/i&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;交易日期 (西元無分隔)&lt;br&gt;交易量_公斤 / 交易金額_元&lt;br&gt;溯源代號&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="300" width="420" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;b style=&quot;font-size:16px;&quot;&gt;TownCropData&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:12px;&quot;&gt;農情調查&lt;/i&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;年度 (民國)&lt;br&gt;種植面積(公頃) / 收穫面積(公頃)&lt;br&gt;收量(公斤)&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="510" width="420" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b style=&quot;font-size:16px;&quot;&gt;CostData&lt;/b&gt;&lt;br&gt;&lt;i style=&quot;font-size:12px;&quot;&gt;生產成本&lt;/i&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;YEAR / COSTITEM / PRICE&lt;br&gt;項目名稱跨年度不一致&lt;br&gt;需 item_map 多對一映射&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2F5233;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="720" width="420" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;b style=&quot;font-size:16px;&quot;&gt;統一轉換&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#E8752A&quot;&gt;rename&lt;br&gt;item_map&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=14;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="560" y="360" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#888888;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="3" target="7" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#888888;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="4" target="7" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#888888;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="5" target="7" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#888888;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="6" target="7" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="&lt;b style=&quot;font-size:14px;&quot;&gt;date&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;datetime64 YYYY-MM-DD&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="860" y="90" width="500" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="&lt;b style=&quot;font-size:14px;&quot;&gt;avg_price / high / mid / low_price&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;交易價格（加權均價）&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="860" y="235" width="500" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="&lt;b style=&quot;font-size:14px;&quot;&gt;total_volume / market_count&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;交易量與市場統計&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="860" y="380" width="500" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="&lt;b style=&quot;font-size:14px;&quot;&gt;tap_volume / tap_amount&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;產銷履歷（甘藍專有）&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="860" y="525" width="500" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="&lt;b style=&quot;font-size:14px;&quot;&gt;total_planted_area / total_production&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;農情調查年度彙整&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="860" y="670" width="500" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="&lt;b style=&quot;font-size:14px;&quot;&gt;cost_total / cost_per_kg / profit ...&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px;&quot;&gt;9 項生產成本&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7BAD6D;fontColor=#FFFFFF;strokeColor=none;fontSize=12;fontStyle=1;shadow=1;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="860" y="815" width="500" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="7" target="12" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="7" target="13" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="7" target="14" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="7" target="15" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="7" target="16" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E8752A;strokeWidth=2;endArrow=block;endFill=1;fontSize=11;fontColor=#888888;" edge="1" source="7" target="17" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

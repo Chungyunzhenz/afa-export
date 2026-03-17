@@ -1,0 +1,4 @@
+﻿planned_area_ha,avg_yield_per_ha,expected_production_kg,recent_avg_price,expected_revenue,cost_per_kg,expected_cost,expected_profit,roi_pct
+1.0,18402.3,18402.0,159.01,2926105.0,9.95,183030.0,2743075.0,1498.7
+5.0,18402.3,92012.0,159.01,14630523.0,9.95,915148.0,13715375.0,1498.7
+10.0,18402.3,184023.0,159.01,29261046.0,9.95,1830296.0,27430749.0,1498.7

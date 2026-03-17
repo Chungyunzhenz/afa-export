@@ -1,0 +1,4 @@
+﻿component,label,first_year,last_year,first_value,last_value,cagr_pct,avg_share_pct,is_fastest
+cost_fertilizer,肥料費,2015,2024,125710.0,154737.0,2.34,6.6,False
+cost_pesticide,農藥費,2015,2024,109722.0,149186.0,3.47,6.1,True
+cost_labor,人工費,2015,2024,392308.0,411521.0,0.53,18.5,False
